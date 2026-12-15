@@ -1,5 +1,5 @@
 context:
-  version: "2.2.1"
+  version: "2.5.0"
 
 package:
   name: veridist
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/v/veridist/veridist-${{ version }}.tar.gz
-  sha256: a549f779757d6bbc100705c96dfd102f1cab1090adf6ab01885196da0bae6659
+  sha256: ee7a48a71b38921ebb5c9d960209c23b2da930959432b30f87a910820f0ac4f3
 
 build:
   noarch: python
